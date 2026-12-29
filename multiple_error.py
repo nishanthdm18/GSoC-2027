@@ -10,7 +10,6 @@
 
 # except FileNotFoundError:
 #     print("Error:File not found!")
-ß
 # except ValueError:
 #     print("Error:Invalid number!")            
 
