@@ -1,0 +1,22 @@
+[
+    {
+        "id": 101,
+        "title": "Login bug",
+        "status": "Open"
+    },
+    {
+        "id": 102,
+        "title": "UI bug",
+        "status": "Closed"
+    },
+    {
+        "id": 103,
+        "title": "API error",
+        "status": "Open"
+    },
+    {
+        "id": 104,
+        "title": "Database bug",
+        "status": "Open"
+    }
+]
